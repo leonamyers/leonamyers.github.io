@@ -1,0 +1,323 @@
+
+/*-- scss:defaults --*/
+
+// COLOR PALETTE
+$forest: #344638;
+$forest-light: #465C49;
+$fern: #687D63;
+$sage: #A5AE94;
+$ivory: #F5F2E9;
+$parchment: #E8E2D3;
+$earth: #A77D5C;
+$charcoal: #343B35;
+$muted: #73786F;
+$white: #FFFFFF;
+
+// GLOBAL COLORS
+$body-bg: $ivory;
+$body-color: $charcoal;
+$link-color: $fern;
+
+// NAVIGATION
+$navbar-bg: $forest;
+$navbar-fg: $ivory;
+
+// HEADINGS
+$headings-color: $forest;
+$headings-font-family: "Cormorant Garamond", Georgia, serif;
+$font-family-sans-serif: "Lato", sans-serif;
+
+// BUTTONS
+$btn-border-radius: 3px;
+$border-radius: 5px;
+
+/*-- scss:rules --*/
+
+
+// IMPORT FONTS
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@300;400;500;600;700&display=swap');
+
+
+// GENERAL WEBSITE STYLING
+
+body {
+  background-color: $ivory;
+  color: $charcoal;
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+#quarto-content {
+  padding-top: 1rem;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+}
+
+
+// HEADINGS
+
+h1, h2, h3, h4, h5 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: $forest;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 2.15rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.55rem;
+}
+
+p {
+  margin-bottom: 1.1rem;
+}
+
+
+// NAVIGATION BAR
+
+.navbar {
+  background-color: $forest !important;
+  padding: 0.8rem 1rem;
+  border-bottom: 2px solid $fern;
+}
+
+.navbar-brand {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.navbar .nav-link {
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: $sage !important;
+}
+
+
+// LINKS
+
+a {
+  color: $fern;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: $earth;
+  text-decoration: none;
+}
+
+
+// PROFILE / ABOUT PAGE
+
+.about-entity {
+  padding-top: 1rem;
+}
+
+.about-image img {
+  border-radius: 4px !important;
+  border: 4px solid $parchment;
+}
+
+.about-links {
+  margin-top: 1rem;
+}
+
+.about-link {
+  border: 1px solid $sage !important;
+  border-radius: 3px !important;
+  padding: 0.4rem 0.8rem !important;
+  transition: background-color 0.2s ease;
+}
+
+.about-link:hover {
+  background-color: $forest !important;
+  color: $ivory !important;
+}
+
+
+// SECTION LABELS
+
+.section-label {
+  color: $fern;
+  text-transform: uppercase;
+  font-size: 0.76rem;
+  letter-spacing: 0.17em;
+  font-weight: 700;
+}
+
+
+// PROJECT CARDS
+
+.project-card {
+  background-color: $white;
+  border: 1px solid $parchment;
+  border-radius: 5px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(52, 70, 56, 0.09);
+}
+
+.project-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 3px;
+  margin-bottom: 1rem;
+}
+
+.project-card h3 {
+  margin-top: 0.5rem;
+}
+
+
+// BUTTONS
+
+.btn {
+  border-radius: 3px;
+  padding: 0.65rem 1.2rem;
+  font-family: "Lato", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  transition: all 0.2s ease;
+}
+
+.btn-success {
+  background-color: $forest;
+  border-color: $forest;
+  color: $ivory;
+}
+
+.btn-success:hover {
+  background-color: $fern;
+  border-color: $fern;
+}
+
+.btn-outline-success {
+  color: $forest;
+  border-color: $forest;
+}
+
+.btn-outline-success:hover {
+  background-color: $forest;
+  color: $ivory;
+}
+
+
+// IMAGES
+
+img {
+  max-width: 100%;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+
+// QUOTES
+
+blockquote {
+  border-left: 3px solid $fern;
+  padding-left: 1.2rem;
+  color: $forest;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.3rem;
+}
+
+
+// TABLES
+
+table {
+  border-color: $parchment !important;
+}
+
+thead {
+  background-color: $parchment;
+  color: $forest;
+}
+
+
+// CODE BLOCKS
+
+pre {
+  border: 1px solid $parchment;
+  border-radius: 5px;
+}
+
+
+// FOOTER
+
+.nav-footer {
+  background-color: $forest;
+  color: $ivory;
+  border-top: 2px solid $fern;
+}
+
+.nav-footer a {
+  color: $sage;
+}
+
+
+// DIVIDERS
+
+hr {
+  border-color: $sage;
+  opacity: 0.45;
+  margin: 2rem 0;
+}
+
+
+// RESPONSIVE DESIGN
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .project-card {
+    margin-bottom: 1rem;
+  }
+
+  main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+}

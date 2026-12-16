@@ -10,7 +10,7 @@ website:
         text: Home
       - projects.qmd
       - coursework.qmd
-      - field-notes-package/field-notes.qmd
+      - field-notes.qmd
 
 format:
   html:
