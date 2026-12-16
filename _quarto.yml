@@ -15,8 +15,8 @@ website:
 format:
   html:
     theme: 
-    - cosmo
-    - styles.css
+     - cosmo
+     - styles.scss
     toc: false
     smooth-scroll: true
 
