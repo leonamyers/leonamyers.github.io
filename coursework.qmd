@@ -1,0 +1,77 @@
+---
+title: "Education & Coursework"
+---
+
+My academic background combines ecosystem science, conservation biology, environmental data science, and sustainability. Through my studies at Colorado State University, I have developed an interdisciplinary understanding of ecological systems and the tools used to evaluate environmental challenges.
+
+## Education
+
+### Colorado State University
+
+**Professional Science Master's – Ecosystem Science and Sustainability**
+
+*August 2026 – Present*
+
+Focus: Carbon Management & Sustainable Food Systems
+
+My graduate studies focus on understanding environmental sustainability through applied science, carbon management, and sustainable food systems.
+
+### Colorado State University
+
+**Bachelor of Science – Ecosystem Science & Sustainability**
+
+*August 2023 – May 2026*
+
+Minor: Conservation Biology
+
+My undergraduate education provided a foundation in ecological systems, biodiversity, conservation, and environmental science.
+
+### Rensselaer Polytechnic Institute
+
+**Environmental Engineering**
+
+*August 2022 – May 2023*
+
+------------------------------------------------------------------------
+
+## Relevant Coursework
+
+### Carbon Management & Sustainability
+
+-   Foundations for Carbon/Greenhouse Gas Management
+
+-   Greenhouse Gas Policies
+
+-   Environmental Data Science – Greenhouse Gas Inventories
+
+-   Sustainability for Professionals
+
+-   Global Climate Change
+
+These courses have helped me develop an understanding of greenhouse gas management, emissions accounting, climate policy, and interdisciplinary approaches to sustainability.
+
+### Geospatial Science & Environmental Data
+
+-   Remote Sensing and Image Interpretation
+
+-   Environmental Data Science Applications
+
+Through these courses, I have developed experience working with environmental datasets, R programming, remote sensing, image interpretation, and geospatial tools to investigate environmental patterns.
+
+### Ecology & Natural Resources
+
+My broader academic background includes coursework in forest ecology, biological diversity, and dendrology and plant identification. These subjects have shaped my interests in forest ecosystems, native plant communities, biodiversity, and conservation.
+
+------------------------------------------------------------------------
+
+## Certifications
+
+-   Project WET — November 2025
+
+-   CITI Program: Humanistic and Behavioral Research — May 2024
+
+------------------------------------------------------------------------
+
+## Areas of Continued Learning
+
+I am particularly interested in continuing to develop my knowledge of forest carbon dynamics, ecosystem management, regenerative agriculture, agrivolatics, and conservation. I hope to build on my technical background while gaining more experience connecting ecological research with land-management decisions.

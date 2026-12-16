@@ -1,0 +1,191 @@
+[
+  {
+    "objectID": "coursework.html",
+    "href": "coursework.html",
+    "title": "Education & Coursework",
+    "section": "",
+    "text": "My academic background combines ecosystem science, conservation biology, environmental data science, and sustainability. Through my studies at Colorado State University, I have developed an interdisciplinary understanding of ecological systems and the tools used to evaluate environmental challenges."
+  },
+  {
+    "objectID": "coursework.html#education",
+    "href": "coursework.html#education",
+    "title": "Education & Coursework",
+    "section": "Education",
+    "text": "Education\n\nColorado State University\nProfessional Science Master’s – Ecosystem Science and Sustainability\nAugust 2026 – Present\nFocus: Carbon Management & Sustainable Food Systems\nMy graduate studies focus on understanding environmental sustainability through applied science, carbon management, and sustainable food systems.\n\n\nColorado State University\nBachelor of Science – Ecosystem Science & Sustainability\nAugust 2023 – May 2026\nMinor: Conservation Biology\nMy undergraduate education provided a foundation in ecological systems, biodiversity, conservation, and environmental science.\n\n\nRensselaer Polytechnic Institute\nEnvironmental Engineering\nAugust 2022 – May 2023"
+  },
+  {
+    "objectID": "coursework.html#relevant-coursework",
+    "href": "coursework.html#relevant-coursework",
+    "title": "Education & Coursework",
+    "section": "Relevant Coursework",
+    "text": "Relevant Coursework\n\nCarbon Management & Sustainability\n\nFoundations for Carbon/Greenhouse Gas Management\nGreenhouse Gas Policies\nEnvironmental Data Science – Greenhouse Gas Inventories\nSustainability for Professionals\nGlobal Climate Change\n\nThese courses have helped me develop an understanding of greenhouse gas management, emissions accounting, climate policy, and interdisciplinary approaches to sustainability.\n\n\nGeospatial Science & Environmental Data\n\nRemote Sensing and Image Interpretation\nEnvironmental Data Science Applications\n\nThrough these courses, I have developed experience working with environmental datasets, R programming, remote sensing, image interpretation, and geospatial tools to investigate environmental patterns.\n\n\nEcology & Natural Resources\nMy broader academic background includes coursework in forest ecology, biological diversity, and dendrology and plant identification. These subjects have shaped my interests in forest ecosystems, native plant communities, biodiversity, and conservation."
+  },
+  {
+    "objectID": "coursework.html#certifications",
+    "href": "coursework.html#certifications",
+    "title": "Education & Coursework",
+    "section": "Certifications",
+    "text": "Certifications\n\nProject WET — November 2025\nCITI Program: Humanistic and Behavioral Research — May 2024"
+  },
+  {
+    "objectID": "coursework.html#areas-of-continued-learning",
+    "href": "coursework.html#areas-of-continued-learning",
+    "title": "Education & Coursework",
+    "section": "Areas of Continued Learning",
+    "text": "Areas of Continued Learning\nI am particularly interested in continuing to develop my knowledge of forest carbon dynamics, ecosystem management, regenerative agriculture, agrivolatics, and conservation. I hope to build on my technical background while gaining more experience connecting ecological research with land-management decisions."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "My academic and research experiences explore the relationships between ecological systems, human activities, and environmental change. Through research, geospatial analysis, and scientific literature review, I have developed experience approaching environmental questions from both ecological and applied management perspectives.\nThe projects below highlight my experience with environmental data, spatial analysis, conservation research, and communicating scientific information."
+  },
+  {
+    "objectID": "projects.html#tree-canopy-cover-at-colorado-state-university",
+    "href": "projects.html#tree-canopy-cover-at-colorado-state-university",
+    "title": "Research & Projects",
+    "section": "Tree Canopy Cover at Colorado State University",
+    "text": "Tree Canopy Cover at Colorado State University\nColorado State University | January 2026 – December 2026\nUrban Forestry | ArcGIS | Geospatial Analysis\nThis research examines changes in tree canopy cover across the Colorado State University campus. Using ArcGIS and spatial-analysis techniques, I analyze campus vegetation patterns and evaluate long-term changes in tree canopy cover.\nThe project considers how infrastructure development and campus land-use changes may affect existing tree resources. An important component of this work is communicating research findings and their implications to the CSU Arboretum Advisory Committee.\nAreas of focus:\n\nSpatial analysis of campus tree canopy cover using ArcGIS.\nEvaluation of long-term vegetation dynamics.\nAssessment of potential infrastructure impacts on campus tree resources.\nCommunicating research findings to an advisory committee."
+  },
+  {
+    "objectID": "projects.html#oil-and-gas-impacts-on-rare-plants-and-invertebrates",
+    "href": "projects.html#oil-and-gas-impacts-on-rare-plants-and-invertebrates",
+    "title": "Research & Projects",
+    "section": "Oil and Gas Impacts on Rare Plants and Invertebrates",
+    "text": "Oil and Gas Impacts on Rare Plants and Invertebrates\nColorado State University | January 2026 – May 2026\nConservation Biology | Environmental Policy | Scientific Literature Review\nWorking alongside the Biological Resources Working Group, I contributed research supporting recommendations related to the regulation and protection of rare plants and invertebrates.\nThis project involved investigating the environmental effects of oil and gas site development across multiple resource-management sectors. I reviewed and synthesized scientific literature, organized relevant research into a resource bank, and developed a policy matrix comparing state approaches to species protection.\nThe policy matrix examined regulatory approaches including prohibitions, recovery plans, consultation processes, landowner incentives, permits, and penalties.\nAreas of focus:\n\nScientific literature review and synthesis.\nResearch on oil and gas development impacts.\nComparison of state-level conservation policies.\nDevelopment of resources to support recommendations for rare plant and invertebrate protection."
+  },
+  {
+    "objectID": "projects.html#effects-of-artificial-light-at-night-on-migratory-bird-species",
+    "href": "projects.html#effects-of-artificial-light-at-night-on-migratory-bird-species",
+    "title": "Research & Projects",
+    "section": "Effects of Artificial Light at Night on Migratory Bird Species",
+    "text": "Effects of Artificial Light at Night on Migratory Bird Species\nColorado State University | August 2024 – May 2025\nEcological Research | RStudio | ArcGIS\nAs part of the CSU SUPER undergraduate research program, I investigated the effects of Artificial Light at Night (ALAN) on migratory bird species.\nThe project explored relationships between artificial nighttime lighting and migratory bird ecology using large ecological datasets. I processed and analyzed data in RStudio and conducted spatial analysis in ArcGIS to investigate environmental and ecological relationships.\nI presented the research at Colorado State University’s Celebrate Undergraduate Research & Creativity (CURC), communicating research methods and findings to a broader audience.\nAreas of focus:\n\nAnalysis and processing of ecological datasets using RStudio.\nSpatial analysis using ArcGIS.\nInvestigation of artificial light pollution and migratory bird ecology.\nScientific communication and undergraduate research presentation."
+  },
+  {
+    "objectID": "projects.html#northern-colorado-native-entrance-garden",
+    "href": "projects.html#northern-colorado-native-entrance-garden",
+    "title": "Research & Projects",
+    "section": "Northern Colorado Native Entrance Garden",
+    "text": "Northern Colorado Native Entrance Garden\nCSU Arboretum | Horticulture & Native Plant Design\nDesigned and established a native plant entrance garden at the CSU Arboretum inspired by the appearance of a natural landscape following a storm. The garden incorporates more than 30 native plant species, all grown from seed, to create a diverse planting that reflects the ecological character of Northern Colorado.\nThe design also integrates reclaimed wood from trees removed during campus construction projects, repurposing these materials as sculptural tree elements within the landscape. By combining native plant propagation with creative material reuse, the project demonstrates how intentional landscape design can support biodiversity, celebrate regional ecosystems, and give new life to materials that might otherwise go to waste.\nKey Contributions\n\nPropagated more than 30 native plant species from seed for use in the garden.\nHelped design and establish a landscape inspired by the natural patterns and character of a post-storm environment.\nRepurposed wood from trees removed during CSU campus construction projects as an integral design feature.\nApplied knowledge of native plant systems, horticulture, and regional ecology to create an educational and visually engaging landscape."
+  },
+  {
+    "objectID": "projects.html#remote-sensing-environmental-data-analysis",
+    "href": "projects.html#remote-sensing-environmental-data-analysis",
+    "title": "Research & Projects",
+    "section": "Remote Sensing & Environmental Data Analysis",
+    "text": "Remote Sensing & Environmental Data Analysis\nAcademic Coursework | ENVI | ArcGIS | RStudio\nMy coursework in remote sensing and environmental data science has provided opportunities to explore how remotely sensed imagery and environmental datasets can be used to investigate landscape patterns and environmental change.\nThrough coursework, I have worked with image interpretation, geospatial analysis, and environmental data-processing techniques. These experiences have strengthened my interest in applying spatial technologies to ecological research, vegetation assessment, and natural resource management.\nAreas of focus:\n\nRemote sensing and image interpretation using ENVI.\nGeospatial analysis and mapping.\nEnvironmental data processing and interpretation.\nApplication of spatial information to environmental questions."
+  },
+  {
+    "objectID": "projects.html#continuing-interests",
+    "href": "projects.html#continuing-interests",
+    "title": "Research & Projects",
+    "section": "Continuing Interests",
+    "text": "Continuing Interests\nI am particularly interested in expanding my research experience in forest ecology, ecosystem carbon storage, native plant communities, regenerative agriculture, and agrovoltaics. I hope to continue exploring how ecological research and geospatial tools can support conservation, sustainable land management, and climate solutions."
+  },
+  {
+    "objectID": "field-notes.html",
+    "href": "field-notes.html",
+    "title": "Field Notes",
+    "section": "",
+    "text": "My interest in environmental science comes from a longstanding curiosity about the relationships between people, plants, and the landscapes we inhabit. Growing up on Colorado’s Western Slope in a small agricultural mountain town that values the interconnectedness of people and the planet, I developed an appreciation for the diversity of ecosystems, the importance of healthy landscapes, and the ways our experiences are shaped by the natural world.\nAs I continue studying ecosystem science and sustainability, I find myself drawn to the connections between ecological research and everyday interactions with the environment. Whether identifying native plants, exploring forest ecosystems, summitting mountains, or working in the CSU arboretum, I am continually reminded that environmental science extends far beyond my degree.\nThis space is an opportunity to document those interests and reflect on the things I am learning along the way."
+  },
+  {
+    "objectID": "field-notes.html#above-treeline",
+    "href": "field-notes.html#above-treeline",
+    "title": "Field Notes",
+    "section": "Above treeline",
+    "text": "Above treeline\nRidgelines and cirques\n\n\n\n\nHuron Peak, 14,004 ft\n\n\n\n\n\nQuandary Peak, 14,272 ft\n\n\n\n\n\nLongs Peak, 14,256 ft\n\n\n\n\n\nConifers in shadow with sunlit valley in the Sawatch Range\n\n\n\n\n\nStill water in an alpine basin in the Arapaho Basin.\n\n\n\n\n\nJagged, snow-streaked peaks in the Grand Teton National Park."
+  },
+  {
+    "objectID": "field-notes.html#small-things",
+    "href": "field-notes.html#small-things",
+    "title": "Field Notes",
+    "section": "Small things",
+    "text": "Small things\nPlants and fungi\n\n\n\n\nColorado blue columbine (Aquilegia coerulea) tucked against a boulder on the trail.\n\n\n\n\n\nLupine (Lupinus) in full bloom.\n\n\n\n\n\nOyster mushrooms (Pleurotus) shelving off a cut stump."
+  },
+  {
+    "objectID": "field-notes.html#under-the-canopy",
+    "href": "field-notes.html#under-the-canopy",
+    "title": "Field Notes",
+    "section": "Under the canopy",
+    "text": "Under the canopy\nLight, leaf litter, and a fall colors.\n\n\n\n\nAspens turning gold where the trail forks, outside Nederland, Colorado.\n\n\n\n\n\nLow sun through an autumn canopy in the CSU arboretum.\n\n\n\n\n\nMountain ash (Sorbus) heavy with red berries in the CSU arboretum."
+  },
+  {
+    "objectID": "field-notes.html#hands-on",
+    "href": "field-notes.html#hands-on",
+    "title": "Field Notes",
+    "section": "Hands-on",
+    "text": "Hands-on\nThe working side of being outside.\n\n\n\n\nGear check: helmets, eye protection, and a chainsaw.\n\n\n\n\n\nUp in the canopy.\n\n\n\n\n\nMilling a log into slabs with a chainsaw mill to make benches for the CSU arboretum.\n\n\n\n\n\nUnloading a trailer full of young plants for the CSU arboretum native entrance bed."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Leona Myers",
+    "section": "",
+    "text": "I am an environmental science graduate student at Colorado State University pursuing a Professional Science Master’s in Ecosystem Science and Sustainability.\nMy interests center around forest ecosystems, carbon management, conservation biology, and sustainable food systems. I am particularly interested in understanding how ecological research, geospatial technology, and interdisciplinary approaches can support ecosystem health and resilience."
+  },
+  {
+    "objectID": "index.html#carbon-management-sustainable-food-systems-ecology-conservation",
+    "href": "index.html#carbon-management-sustainable-food-systems-ecology-conservation",
+    "title": "Leona Myers",
+    "section": "",
+    "text": "I am an environmental science graduate student at Colorado State University pursuing a Professional Science Master’s in Ecosystem Science and Sustainability.\nMy interests center around forest ecosystems, carbon management, conservation biology, and sustainable food systems. I am particularly interested in understanding how ecological research, geospatial technology, and interdisciplinary approaches can support ecosystem health and resilience."
+  },
+  {
+    "objectID": "index.html#areas-of-interest",
+    "href": "index.html#areas-of-interest",
+    "title": "Leona Myers",
+    "section": "Areas of Interest",
+    "text": "Areas of Interest\n\n\nForest Ecology & Carbon Management\nExploring forest ecosystems, carbon storage, ecological restoration, and sustainable land management.\n\n\nSustainable Food Systems\nInterested in regenerative agriculture, soil health, and the relationship between agricultural practices and ecosystem sustainability.\n\n\nConservation & Biodiversity\nPassionate about native plant communities, biodiversity, ecological relationships, and conservation.\n\n\nGeospatial Science & Research\nUsing GIS, remote sensing, and environmental data analysis to better understand environmental change."
+  },
+  {
+    "objectID": "index.html#explore-my-work",
+    "href": "index.html#explore-my-work",
+    "title": "Leona Myers",
+    "section": "Explore My Work",
+    "text": "Explore My Work\nExplore my academic projects, research, professional experience, and developing interests in environmental science and sustainability.\n\nProjects\nCoursework\nField Notes"
+  },
+  {
+    "objectID": "field-notes-package/field-notes.html",
+    "href": "field-notes-package/field-notes.html",
+    "title": "Field Notes",
+    "section": "",
+    "text": "My interest in environmental science comes from a longstanding curiosity about the relationships between people, plants, and the landscapes we inhabit. Growing up on Colorado’s Western Slope in a small agricultural mountain town that values the interconnectedness of people and the planet, I developed an appreciation for the diversity of ecosystems, the importance of healthy landscapes, and the ways our experiences are shaped by nature.\nAs I continue studying ecosystem science and sustainability, I find myself drawn to the connections between ecological research and everyday interactions with the environment. Whether identifying native plants, exploring forest ecosystems, summitting mountains, or working in the CSU arboretum, I am continually reminded that environmental science extends far beyond my degree.\nThis space is an opportunity to document those interests and reflect on the things I am learning along the way."
+  },
+  {
+    "objectID": "field-notes-package/field-notes.html#above-treeline",
+    "href": "field-notes-package/field-notes.html#above-treeline",
+    "title": "Field Notes",
+    "section": "Above treeline",
+    "text": "Above treeline\nRidgelines and cirques\n\n\n\n\nHuron Peak, 14,004 ft\n\n\n\n\n\nQuandary Peak, 14,272 ft\n\n\n\n\n\nLongs Peak, 14,256 ft\n\n\n\n\n\nConifers in shadow with sunlit valley in the Sawatch Range\n\n\n\n\n\nStill water in an alpine basin in the Arapaho Basin.\n\n\n\n\n\nJagged, snow-streaked peaks in the Grand Teton National Park."
+  },
+  {
+    "objectID": "field-notes-package/field-notes.html#small-things",
+    "href": "field-notes-package/field-notes.html#small-things",
+    "title": "Field Notes",
+    "section": "Small things",
+    "text": "Small things\nPlants and fungi\n\n\n\n\nColorado blue columbine (Aquilegia coerulea) tucked against a boulder on the trail.\n\n\n\n\n\nLupine (Lupinus) in full bloom.\n\n\n\n\n\nOyster mushrooms (Pleurotus) shelving off a cut stump."
+  },
+  {
+    "objectID": "field-notes-package/field-notes.html#under-the-canopy",
+    "href": "field-notes-package/field-notes.html#under-the-canopy",
+    "title": "Field Notes",
+    "section": "Under the canopy",
+    "text": "Under the canopy\nLight, leaf litter, and a fall colors.\n\n\n\n\nAspens turning gold where the trail forks, outside Nederland, Colorado.\n\n\n\n\n\nLow sun through an autumn canopy in the CSU arboretum.\n\n\n\n\n\nMountain ash (Sorbus) heavy with red berries in the CSU arboretum."
+  },
+  {
+    "objectID": "field-notes-package/field-notes.html#hands-on",
+    "href": "field-notes-package/field-notes.html#hands-on",
+    "title": "Field Notes",
+    "section": "Hands-on",
+    "text": "Hands-on\nThe working side of being outside.\n\n\n\n\nGear check: helmets, eye protection, and a chainsaw.\n\n\n\n\n\nUp in the canopy.\n\n\n\n\n\nMilling a log into slabs with a chainsaw mill to make benches for the CSU arboretum.\n\n\n\n\n\nUnloading a trailer full of young plants for the CSU arboretum native entrance bed."
+  }
+]

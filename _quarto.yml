@@ -1,21 +1,24 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "leonamyers.github.io"
+  title: "Leona Myers"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - projects.qmd
+      - coursework.qmd
+      - field-notes-package/field-notes.qmd
 
 format:
   html:
     theme:
       - cosmo
-      - brand
-    css: styles.css
-    toc: true
+      - styles.css
+    toc: false
+    smooth-scroll: true
 
 editor: visual
 

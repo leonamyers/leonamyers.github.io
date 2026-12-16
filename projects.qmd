@@ -1,0 +1,123 @@
+---
+title: "Research & Projects"
+---
+
+My academic and research experiences explore the relationships between ecological systems, human activities, and environmental change. Through research, geospatial analysis, and scientific literature review, I have developed experience approaching environmental questions from both ecological and applied management perspectives.
+
+The projects below highlight my experience with environmental data, spatial analysis, conservation research, and communicating scientific information.
+
+------------------------------------------------------------------------
+
+## Tree Canopy Cover at Colorado State University
+
+**Colorado State University \| January 2026 – December 2026**
+
+*Urban Forestry \| ArcGIS \| Geospatial Analysis*
+
+This research examines changes in tree canopy cover across the Colorado State University campus. Using ArcGIS and spatial-analysis techniques, I analyze campus vegetation patterns and evaluate long-term changes in tree canopy cover.
+
+The project considers how infrastructure development and campus land-use changes may affect existing tree resources. An important component of this work is communicating research findings and their implications to the CSU Arboretum Advisory Committee.
+
+**Areas of focus:**
+
+-   Spatial analysis of campus tree canopy cover using ArcGIS.
+
+-   Evaluation of long-term vegetation dynamics.
+
+-   Assessment of potential infrastructure impacts on campus tree resources.
+
+-   Communicating research findings to an advisory committee.
+
+------------------------------------------------------------------------
+
+## Oil and Gas Impacts on Rare Plants and Invertebrates
+
+**Colorado State University \| January 2026 – May 2026**
+
+*Conservation Biology \| Environmental Policy \| Scientific Literature Review*
+
+Working alongside the Biological Resources Working Group, I contributed research supporting recommendations related to the regulation and protection of rare plants and invertebrates.
+
+This project involved investigating the environmental effects of oil and gas site development across multiple resource-management sectors. I reviewed and synthesized scientific literature, organized relevant research into a resource bank, and developed a policy matrix comparing state approaches to species protection.
+
+The policy matrix examined regulatory approaches including prohibitions, recovery plans, consultation processes, landowner incentives, permits, and penalties.
+
+**Areas of focus:**
+
+-   Scientific literature review and synthesis.
+
+-   Research on oil and gas development impacts.
+
+-   Comparison of state-level conservation policies.
+
+-   Development of resources to support recommendations for rare plant and invertebrate protection.
+
+------------------------------------------------------------------------
+
+## Effects of Artificial Light at Night on Migratory Bird Species
+
+**Colorado State University \| August 2024 – May 2025**
+
+*Ecological Research \| RStudio \| ArcGIS*
+
+As part of the CSU SUPER undergraduate research program, I investigated the effects of Artificial Light at Night (ALAN) on migratory bird species.
+
+The project explored relationships between artificial nighttime lighting and migratory bird ecology using large ecological datasets. I processed and analyzed data in RStudio and conducted spatial analysis in ArcGIS to investigate environmental and ecological relationships.
+
+I presented the research at Colorado State University's Celebrate Undergraduate Research & Creativity (CURC), communicating research methods and findings to a broader audience.
+
+**Areas of focus:**
+
+-   Analysis and processing of ecological datasets using RStudio.
+
+-   Spatial analysis using ArcGIS.
+
+-   Investigation of artificial light pollution and migratory bird ecology.
+
+-   Scientific communication and undergraduate research presentation.
+
+------------------------------------------------------------------------
+
+## Northern Colorado Native Entrance Garden
+
+*CSU Arboretum \| Horticulture & Native Plant Design*
+
+Designed and established a native plant entrance garden at the CSU Arboretum inspired by the appearance of a natural landscape following a storm. The garden incorporates more than 30 native plant species, all grown from seed, to create a diverse planting that reflects the ecological character of Northern Colorado.
+
+The design also integrates reclaimed wood from trees removed during campus construction projects, repurposing these materials as sculptural tree elements within the landscape. By combining native plant propagation with creative material reuse, the project demonstrates how intentional landscape design can support biodiversity, celebrate regional ecosystems, and give new life to materials that might otherwise go to waste.
+
+**Key Contributions**
+
+-   Propagated more than 30 native plant species from seed for use in the garden.
+
+-   Helped design and establish a landscape inspired by the natural patterns and character of a post-storm environment.
+
+-   Repurposed wood from trees removed during CSU campus construction projects as an integral design feature.
+
+-   Applied knowledge of native plant systems, horticulture, and regional ecology to create an educational and visually engaging landscape.
+
+------------------------------------------------------------------------
+
+## Remote Sensing & Environmental Data Analysis
+
+*Academic Coursework \| ENVI \| ArcGIS \| RStudio*
+
+My coursework in remote sensing and environmental data science has provided opportunities to explore how remotely sensed imagery and environmental datasets can be used to investigate landscape patterns and environmental change.
+
+Through coursework, I have worked with image interpretation, geospatial analysis, and environmental data-processing techniques. These experiences have strengthened my interest in applying spatial technologies to ecological research, vegetation assessment, and natural resource management.
+
+**Areas of focus:**
+
+-   Remote sensing and image interpretation using ENVI.
+
+-   Geospatial analysis and mapping.
+
+-   Environmental data processing and interpretation.
+
+-   Application of spatial information to environmental questions.
+
+------------------------------------------------------------------------
+
+## Continuing Interests
+
+I am particularly interested in expanding my research experience in forest ecology, ecosystem carbon storage, native plant communities, regenerative agriculture, and agrovoltaics. I hope to continue exploring how ecological research and geospatial tools can support conservation, sustainable land management, and climate solutions.

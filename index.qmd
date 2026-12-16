@@ -1,11 +1,60 @@
 ---
-title: "leonamyers.github.io"
+title: "Leona Myers"
+image: media/leonaprofile.JPG
+toc: false
+about: 
+  template: trestles
+  image-shape: rectangle
+  image-width: 17em
+  links:
+    - text: LinkedIn
+      href: https://www.linkedin.com/in/leonamyers/
+      target: _blank
+    - text: GitHub
+      href: https://github.com/leonamyers
+      target: _blank 
+    - text: Email
+      href: mailto:leona18@colostate.edu
 ---
 
-This is a Quarto website.
+## Carbon Management \| Sustainable Food Systems \| Ecology & Conservation
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am an environmental science graduate student at Colorado State University pursuing a Professional Science Master's in Ecosystem Science and Sustainability.
 
-```{r}
-1 + 1
-```
+My interests center around forest ecosystems, carbon management, conservation biology, and sustainable food systems. I am particularly interested in understanding how ecological research, geospatial technology, and interdisciplinary approaches can support ecosystem health and resilience.
+
+## Areas of Interest
+
+::::::: grid
+::: {.g-col-12 .g-col-md-6}
+### Forest Ecology & Carbon Management
+
+Exploring forest ecosystems, carbon storage, ecological restoration, and sustainable land management.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Sustainable Food Systems
+
+Interested in regenerative agriculture, soil health, and the relationship between agricultural practices and ecosystem sustainability.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Conservation & Biodiversity
+
+Passionate about native plant communities, biodiversity, ecological relationships, and conservation.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Geospatial Science & Research
+
+Using GIS, remote sensing, and environmental data analysis to better understand environmental change.
+:::
+:::::::
+
+## Explore My Work
+
+Explore my academic projects, research, professional experience, and developing interests in environmental science and sustainability.
+
+-   [Projects](projects.qmd)
+-   [Coursework](coursework.qmd)
+-   [Field Notes](field-notes.qmd)

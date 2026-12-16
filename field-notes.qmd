@@ -1,0 +1,73 @@
+---
+title: "Field Notes"
+subtitle: "A collection of observations, reflections, and interests inspired by the natural world."
+toc: false
+css: field-notes.css
+lightbox:
+  match: auto
+  effect: fade
+  desc-position: bottom
+  loop: true
+---
+
+My interest in environmental science comes from a longstanding curiosity about the relationships between people, plants, and the landscapes we inhabit. Growing up on Colorado's Western Slope in a small agricultural mountain town that values the interconnectedness of people and the planet, I developed an appreciation for the diversity of ecosystems, the importance of healthy landscapes, and the ways our experiences are shaped by the natural world.
+
+As I continue studying ecosystem science and sustainability, I find myself drawn to the connections between ecological research and everyday interactions with the environment. Whether identifying native plants, exploring forest ecosystems, summitting mountains, or working in the CSU arboretum, I am continually reminded that environmental science extends far beyond my degree.
+
+This space is an opportunity to document those interests and reflect on the things I am learning along the way.
+
+## Above treeline
+
+*Ridgelines and cirques*
+
+::: {.fn-grid .column-page}
+![Huron Peak, 14,004 ft](media/field-notes/summit-ridge.jpg){fig-alt="A hiker in dark clothing stands on a rocky summit with snow patches, mountain ranges stretching out under a deep blue sky with scattered clouds." group="field-notes"}
+
+![Quandary Peak, 14,272 ft](media/field-notes/quandary-summit.jpg){fig-alt="Three smiling hikers on the summit of Quandary Peak holding a cardboard sign reading Quandary Peak 14,272 ft and a green Warner College of Natural Resources bandana, with mountains and clouds behind them." group="field-notes"}
+
+![Longs Peak, 14,256 ft](media/field-notes/early-snow.jpg){fig-alt="A rocky trail climbs toward steep granite cliffs lightly dusted with fresh snow under a clear blue sky." group="field-notes"}
+
+![Conifers in shadow with sunlit valley in the Sawatch Range](media/field-notes/conifer-valley.jpg){fig-alt="Dark silhouettes of spruce and fir in the foreground, with a forested valley glowing in sunlight and pale rocky peaks under a blue sky." group="field-notes"}
+
+![Still water in an alpine basin in the Arapaho Basin.](media/field-notes/alpine-lake.jpg){fig-alt="A small alpine lake reflecting a curved ridge of pink and orange rock, with a cluster of evergreen trees on the shore." group="field-notes"}
+
+![Jagged, snow-streaked peaks in the Grand Teton National Park.](media/field-notes/framed-peaks.jpg){fig-alt="Sharp, snow-streaked mountain peaks seen through a gap between dark evergreen branches." group="field-notes"}
+:::
+
+## Small things
+
+*Plants and fungi*
+
+::: {.fn-grid .column-page}
+![Colorado blue columbine (*Aquilegia coerulea*) tucked against a boulder on the trail.](media/field-notes/columbine.jpg){fig-alt="Two white and pale-blue columbine flowers with long spurs growing from a small green plant beside a rust-stained boulder." group="field-notes"}
+
+![Lupine (*Lupinus*) in full bloom.](media/field-notes/lupine.jpg){fig-alt="A dense cluster of tall purple and white lupine flower spikes against a soft green meadow background." group="field-notes"}
+
+![Oyster mushrooms (*Pleurotus*) shelving off a cut stump.](media/field-notes/oyster-mushrooms.jpg){fig-alt="A stacked cluster of tan, ruffled mushrooms with visible gills growing from the edge of a tree stump and trunk." group="field-notes"}
+:::
+
+## Under the canopy
+
+*Light, leaf litter, and a fall colors.*
+
+::: {.fn-grid .column-page}
+![Aspens turning gold where the trail forks, outside Nederland, Colorado.](media/field-notes/aspen-trail.jpg){fig-alt="A dirt trail splits through dark conifers and bright yellow aspens, with orange-lit clouds in a blue sky above." group="field-notes"}
+
+![Low sun through an autumn canopy in the CSU arboretum.](media/field-notes/autumn-light.jpg){fig-alt="Sunlight streaming through hazy air between tree trunks, with fallen orange leaves covering the ground." group="field-notes"}
+
+![Mountain ash (*Sorbus*) heavy with red berries in the CSU arboretum.](media/field-notes/mountain-ash.jpg){fig-alt="A two-stemmed tree with clusters of bright red berries and feathery green leaves against a blue sky, over a path of rust-colored leaves." group="field-notes"}
+:::
+
+## Hands-on
+
+*The working side of being outside.*
+
+::: {.fn-grid .column-page}
+![Gear check: helmets, eye protection, and a chainsaw.](media/field-notes/saw-day.jpg){fig-alt="Two people in hard hats and safety glasses look up at the camera on a shaded, mulched ground, with green climbing rope and an orange chainsaw bar cover beside them." group="field-notes"}
+
+![Up in the canopy.](media/field-notes/tree-climb.jpg){fig-alt="A climber in a helmet and harness smiles from within the branches of a large tree, rope running down toward another climber below." group="field-notes"}
+
+![Milling a log into slabs with a chainsaw mill to make benches for the CSU arboretum.](media/field-notes/log-milling.jpg){fig-alt="A person in a blue helmet and face shield guides a chainsaw mill along a large log, with sawdust on the ground and evergreens behind." group="field-notes"}
+
+![Unloading a trailer full of young plants for the CSU arboretum native entrance bed.](media/field-notes/plant-trailer.jpg){fig-alt="A person leans over a flatbed trailer packed with potted shrubs, grasses, and flowering plants, with a white pickup truck and mulch pile behind." group="field-notes"}
+:::
